@@ -7,13 +7,11 @@ edges (road segments between intersections) will be taken into account.
 
 [[images/grid0.png]]
 
-Now you ride from `a` to `f` over `b` and `c` and need `10 + 11 + 12 = 33`
-seconds (green):  
+Now you make `a→b→c→f` and need `10 + 11 + 12 = 33` seconds (green):  
 
 [[images/grid1.png]]
 
-The next day you ride from `a` to `f` over `d` and `e` and need `9
-+ 8 + 7 = 24` seconds (blue):
+The next day you make `a→d→e→f` need `9 + 8 + 7 = 24` seconds (blue):
 
 [[images/grid2.png]]
 
@@ -21,7 +19,7 @@ The blue `a→d→e→f` would be currently the “optimal” route.
 
 But on the third day you make a short round-trip `a→b→e→d→a` in
 `15 + 5 + 9 + 9 = 38` seconds (red).
-This trip even does not reach `f` and on the first segment `a→b` it was slower
+This trip even does not reach `f` and on the first segment `a→b` it is slower
 than the green one (because of more traffic).
 
 [[images/grid3.png]]
@@ -44,4 +42,7 @@ the path `a→b→e→f` will take `10 + 5 + 7 = 22`, which is better than `a→
 `9 + 8 + 7 = 24`.
 
 If you want to “make sure” you arrive in time, expect you'll need 15 seconds
-for `a→b` and therefore is `a→d→e→f` the better choice.
+for `a→b` and therefore `a→d→e→f` is the better choice.
+
+Now imagine your world with dozens or hundreds of nodes and as many values per
+edge!
